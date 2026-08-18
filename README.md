@@ -1,3 +1,5 @@
+
+
 # 🌪️ TENSOR-VORTEX v0.1
 
 *The Mathematical Trading Titan.*
@@ -392,7 +394,7 @@ Le dossier `logs/` contient la mémoire de l'IA :
 - `mt5_errors.log` : Répertorie les erreurs de connexion au serveur du broker.
 
 ### 3. Problèmes Communs
-- **"MT5 Connection Failed"** : Vérifiez que le terminal MT5 est installé et que le chemin dans `user_config.yaml` est correct.
+- **"MT5 Connection Failed"** : Vérifiez que le terminal MT5 est ouvert et que `MT5_PATH` et les identifiants dans `.env` sont corrects.
 - **"CUDA Error"** : Votre GPU n'est pas compatible ou les drivers Nvidia sont absents. Activez `force_cpu: True` dans la config.
 - **"Permission Denied"** : Lancez votre terminal (PowerShell ou Bash) avec des privilèges administrateur/sudo.
 
